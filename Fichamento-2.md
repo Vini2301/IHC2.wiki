@@ -1,0 +1,14 @@
+# Me sinto de mãos dadas! Um estudo sobre efeitos de comunidade no comportamento online de suas participantes
+MENEZES, Talita; MARQUES, Joanna; ANDRADE, Nazareno. Me sinto de mãos dadas! Um estudo sobre efeitos de comunidade no comportamento online de suas participantes. In: Anais do XIV Simpósio Brasileiro de Sistemas Colaborativos. SBC, 2017. p. 240-254.
+
+## 1. Fichamento de Conteúdo
+O artigo diante de fatos como a violência contra a mulher, sendo ela física, verbal, sexual, psicológica, institucional ou moral aborda sobre a relação entre esses fatos e o mundo online. O objetivo do artigo é realizar um estudo de caso qualitativo na comunidade "Vamos Juntas? - Campina Grande" sobre o impacto da violência sofrida cotidianamente pelas mulheres na socialização em comunidades online, e sobre a importância de espaços colaborativos como este na vida das suas integrantes. O método de trabalho utilizado foi um estudo qualitativo que foi realizado através de entrevistas semiestruturadas e observação de uma comunidade online do Facebook, as entrevistas eram divididas em três segmentos de perguntas dissertativas: i) questões menos invasivas, ii) introdução e evolução em assuntos mais densos e pessoais e iii) encerramento da entrevista e questionamentos agradáveis para aliviar o fim do encontro. O artigo conclui que a participação o na referida comunidade contribuiu positivamente no aspecto de empoderamento e mudança de atitude e pensamento de suas integrantes. 
+
+## 2. Fichamento Bibliográfico
+* _Cyber violence_ (Violência cibernética) é uma ameaça ou ataque realizado na internet (página 1) .
+* _Third Place_ é um espaço que começou como ferramenta para conseguir caronas durante uma festividade, evoluiu ao ponto ponto de tornar-se um refúgio às suas integrantes (página 12).
+* _MAXQDA Plus 12_ é um software acadêmico para análise de dados qualitativos e métodos mistos de pesquisa (página 7).
+## 3. Fichamento de Citações
+* "Vamos Juntas?” foi um movimento nascido a partir de uma experiência de insegurança vivenciada pela jornalista Babi Souza, 24 anos, em uma praça mal iluminada em Porto Alegre."
+* "As conexões interpessoais geradas por meio do compartilhamento de vivências no grupo pode ser um fator determinante para o sucesso do mesmo, no sentido de motivação dos membros a contar seus casos e também de permanecer ali apoiando, ajudando e tendo cuidado com outras colegas."
+* "Segundo relatório da Organização das Nações Unidas , um apanhado em escala global sobre a violência no ciberespaço, 75% das mulheres que utilizam a internet em todo mundo já sofreram exposição a algum tipo de violência."
